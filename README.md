@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Simran Singh 👋
 
-<!--
-**Simran54666/Simran54666** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst with SQL, Power BI, and ML experience, now building GenAI
+tools where business users ask questions in plain English and get
+answers from their data and documents.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🔍 RAG app: chat with business documents (with citations)
+- 🗄️ Text-to-SQL assistant on my e-commerce sales data
+- 🤖 LLM agents for data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+SQL · Power BI · Python · Pandas · Jupyter · (learning) LLM APIs, RAG, LangChain
+
+## Projects
+- [Ecommerce Sales Analysis](https://github.com/Simran54666/Ecommerce_sales_analysis)
+- [Airline Satisfaction Classification](https://github.com/Simran54666/Airline-Satisfaction-Customer-Classification)
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/simran-singh-analyst23/)
